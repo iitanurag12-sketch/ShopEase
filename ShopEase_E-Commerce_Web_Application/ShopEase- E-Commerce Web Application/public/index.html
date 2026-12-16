@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShopEase | Online Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#"><span>S</span> ShopEase</a>
+  <input id="search" class="search" placeholder="Search products...">
+  <div class="header-actions"><button id="accountBtn" class="ghost">♙ <span id="accountLabel">Sign in</span></button><button id="cartBtn" class="cart">Cart <b id="cartCount">0</b></button></div>
+</header>
+<main>
+<section class="hero"><div><p class="eyebrow">THE EVERYDAY SHOPPING DESTINATION</p><h1>Good finds.<br><i>Great feeling.</i></h1><p class="hero-text">Discover useful everyday essentials, handpicked for your lifestyle.</p><button class="primary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop collection →</button></div><div class="hero-visual"><div class="sun"></div><div class="bag">🛍️</div><span class="float f1">✦ New finds</span><span class="float f2">♡ Made for you</span></div></section>
+<section class="categories"><button class="category selected" data-category="">All products</button><button class="category" data-category="Electronics">Electronics</button><button class="category" data-category="Fashion">Fashion</button><button class="category" data-category="Home">Home & living</button></section>
+<section id="shop" class="shop"><div class="section-title"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Popular products</h2></div><span id="resultCount"></span></div><div id="products" class="grid"><p>Loading products...</p></div></section>
+<section class="benefits"><div>✦ <b>Easy shopping</b><small>A smooth shopping experience</small></div><div>♡ <b>Everyday picks</b><small>Useful things, fair prices</small></div><div>✓ <b>Order history</b><small>Your purchases in one place</small></div></section>
+</main>
+<footer><a class="logo" href="#"><span>S</span> ShopEase</a><p>Shop smarter, every day. © 2026 ShopEase</p></footer>
+<div id="overlay" class="overlay"></div>
+<aside id="drawer" class="drawer"><div class="drawer-head"><div><p class="eyebrow">YOUR BAG</p><h2>Shopping cart</h2></div><button class="close" data-close>×</button></div><div id="cartItems"></div><div class="drawer-bottom"><div class="total"><span>Subtotal</span><b id="cartTotal">₹0</b></div><button id="checkoutBtn" class="primary wide">Checkout →</button></div></aside>
+<div id="authModal" class="modal"><button class="close modal-x" data-close>×</button><p class="eyebrow">WELCOME</p><h2 id="authTitle">Sign in</h2><p class="muted">Sign in to place orders and see your order history.</p><form id="authForm"><div id="nameWrap" class="field hidden"><label>Name</label><input id="authName" autocomplete="name"></div><div class="field"><label>Email</label><input id="authEmail" type="email" required></div><div class="field"><label>Password</label><input id="authPassword" type="password" minlength="6" required></div><button class="primary wide" id="authSubmit">Sign in</button></form><p class="switch"> <span id="switchText">New here?</span> <button id="switchAuth">Create account</button></p><p id="authMessage" class="message"></p></div>
+<script src="app.js"></script>
+</body></html>
